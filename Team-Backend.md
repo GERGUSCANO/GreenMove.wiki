@@ -1,0 +1,1 @@
+LLevaran un registro pormenorizado de cada reunion o de cada CRUD realizado.
