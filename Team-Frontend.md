@@ -1,0 +1,1 @@
+Llevaran un registro pormenorizado de cada reunion o modificacion realizados sobre documentacion o desarrollo
